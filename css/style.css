@@ -1541,8 +1541,8 @@ body.project-screen-active .side-number {
 .slink-cards-container {
   margin-left: 5.0vw;
   --slink-skew: -22deg;
-  --card-height: clamp(70px, 9.0vh, 84px);
-  --card-gap: clamp(10px, 1.4vh, 15px);
+  --card-height: clamp(64px, 8.2vh, 78px);
+  --card-gap: clamp(9px, 1.25vh, 14px);
   display: flex;
   flex-direction: column;
   gap: var(--card-gap);
@@ -1597,6 +1597,11 @@ body.project-screen-active .side-number {
 
 .slink-card:nth-child(5) {
   --card-delay: 200ms;
+  animation-delay: calc(var(--card-delay) + 90ms);
+}
+
+.slink-card:nth-child(6) {
+  --card-delay: 250ms;
   animation-delay: calc(var(--card-delay) + 90ms);
 }
 

@@ -39,6 +39,10 @@ const options = [
       {
         title: "SkyBean Adventure & PRD Studio",
         desc: "3D tropical ocean platformer in Three.js and AI-powered PRD/GDD architecture studio in React."
+      },
+      {
+        title: "Quantitative Data Analyst Portfolio",
+        desc: "End-to-end data analysis portfolio with 4 reproducible Python & SQLite case studies and interactive Chart.js visuals."
       }
     ]
   },
@@ -190,6 +194,19 @@ const slinkData = [
     image: "assets/projects/5.jpg",
     url: "https://fatkhulb.github.io/PRD-Studio/",
     linkLabel: "Open Project"
+  },
+  {
+    numeral: "VI",
+    title: "DATA ANALYST PORTFOLIO",
+    fullTitle: "QUANTITATIVE DATA ANALYST PORTFOLIO",
+    subtitle: "Data Analytics · 2026 · Python, SQLite, Chart.js",
+    type: "Data Analytics",
+    year: "2026",
+    tools: ["Python", "SQLite", "SQL", "SciPy", "NumPy", "Chart.js"],
+    desc: "An end-to-end quantitative Data Analyst portfolio featuring 4 reproducible case studies: E-Commerce Cohort Survival LTV, Bayesian & CUPED A/B Testing, Fintech Credit Risk Cutoff, and IDX Markowitz Portfolio Optimization.",
+    image: "assets/projects/6.jpg",
+    url: "https://fatkhulb.github.io/portda/",
+    linkLabel: "Open Portfolio"
   }
 ];
 
