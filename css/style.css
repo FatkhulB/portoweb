@@ -2951,11 +2951,45 @@ body.about-screen-active .character-viewport {
   }
 }
 
-@media (max-height: 620px) {
+@media (max-height: 780px) and (min-height: 501px) and (min-width: 601px) {
+  #project-page .slink-preview-panel {
+    padding: 1.5vh 0 7.5vh;
+  }
+
+  #project-page .slink-preview-body {
+    padding: 14px 20px 16px;
+    gap: 8px;
+  }
+
+  #project-page .slink-preview-title {
+    font-size: clamp(1.05rem, 1.25vw, 1.26rem);
+  }
+
+  #project-page .slink-preview-desc {
+    font-size: 0.82rem;
+    line-height: 1.46;
+  }
+
+  #project-page .slink-tool-chip {
+    font-size: 0.68rem;
+    padding: 2px 8px;
+  }
+
+  #project-page .slink-preview-actions {
+    margin-top: 4px;
+  }
+
+  #project-page .slink-preview-open-btn {
+    padding: 7px 15px 7px 17px;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-height: 620px) and (min-height: 501px) and (min-width: 601px) {
   #project-page .slink-preview-panel {
     box-sizing: border-box;
-    max-height: calc(100vh - 6vh);
-    max-height: calc(100dvh - 6vh);
+    max-height: calc(100vh - 104px);
+    max-height: calc(100dvh - 104px);
     overflow-y: auto;
     overscroll-behavior: contain;
     padding: 1vh 10px 2vh 12px;
