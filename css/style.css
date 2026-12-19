@@ -1569,40 +1569,12 @@ body.project-screen-active .side-number {
   background: transparent;
   padding: 0;
   user-select: none;
+  -webkit-tap-highlight-color: transparent;
   text-align: left;
 
   /* Staggered non-simultaneous entrance animation */
   animation: slinkCardSlideIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-
-.slink-card:nth-child(1) {
-  --card-delay: 0ms;
-  animation-delay: calc(var(--card-delay) + 90ms);
-}
-
-.slink-card:nth-child(2) {
-  --card-delay: 50ms;
-  animation-delay: calc(var(--card-delay) + 90ms);
-}
-
-.slink-card:nth-child(3) {
-  --card-delay: 100ms;
-  animation-delay: calc(var(--card-delay) + 90ms);
-}
-
-.slink-card:nth-child(4) {
-  --card-delay: 150ms;
-  animation-delay: calc(var(--card-delay) + 90ms);
-}
-
-.slink-card:nth-child(5) {
-  --card-delay: 200ms;
-  animation-delay: calc(var(--card-delay) + 90ms);
-}
-
-.slink-card:nth-child(6) {
-  --card-delay: 250ms;
-  animation-delay: calc(var(--card-delay) + 90ms);
+  animation-delay: calc(var(--card-idx, 0) * 50ms + 90ms);
 }
 
 @keyframes slinkCardSlideIn {
@@ -1622,9 +1594,11 @@ body.project-screen-active .side-number {
   }
 }
 
-.slink-card:hover:not(.active) {
-  transform: skewX(var(--card-skew)) translateX(8px);
-  filter: drop-shadow(0 2px 12px rgba(0, 160, 255, 0.35));
+@media (hover: hover) {
+  .slink-card:hover:not(.active) {
+    transform: skewX(var(--card-skew)) translateX(8px);
+    filter: drop-shadow(0 2px 12px rgba(0, 160, 255, 0.35));
+  }
 }
 
 .slink-card.active {
@@ -1788,6 +1762,7 @@ body.project-screen-active .side-number {
   display: flex;
   align-items: center;
   gap: 0.35rem;
+  -webkit-tap-highlight-color: transparent;
   transition: transform 0.15s ease;
 }
 
@@ -1795,8 +1770,10 @@ body.project-screen-active .side-number {
   display: block;
 }
 
-.slink-hud-btn:hover {
-  transform: scale(1.08);
+@media (hover: hover) {
+  .slink-hud-btn:hover {
+    transform: scale(1.08);
+  }
 }
 
 /* Responsive Scaling for Smaller Heights */
@@ -2770,17 +2747,49 @@ body.about-screen-active .character-viewport {
 #project-page .slink-left-column {
   flex: 1 1 auto;
   min-width: 0;
-  max-width: 54vw;
+  max-width: 58vw;
+}
+
+#project-page .slink-cards-container {
+  --card-height: clamp(54px, 6.6vh, 68px);
+  --card-gap: clamp(7px, 0.95vh, 11px);
+  margin-left: calc(5.0vw - 18px);
+  width: fit-content;
+  max-width: calc(100% - (5.0vw - 18px));
+  max-height: calc(100vh - clamp(185px, 24vh, 225px));
+  max-height: calc(100dvh - clamp(185px, 24vh, 225px));
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  padding: 8px 40px 18px 18px;
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: #16cffb rgba(2, 11, 24, 0.6);
+}
+
+#project-page .slink-cards-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+#project-page .slink-cards-container::-webkit-scrollbar-track {
+  background: rgba(2, 11, 24, 0.6);
+}
+
+#project-page .slink-cards-container::-webkit-scrollbar-thumb {
+  background: #16cffb;
+  border-radius: 3px;
+  box-shadow: 0 0 6px rgba(22, 207, 251, 0.8);
 }
 
 #project-page .slink-card {
-  width: clamp(440px, 44vw, 680px);
-  max-width: calc(100% - 20px);
+  width: clamp(380px, 41.5vw, 650px);
+  max-width: calc(100% - var(--card-idx, 0) * 0.45vw);
+  flex-shrink: 0;
 }
 
 #project-page .slink-card.active {
-  width: clamp(470px, 47.5vw, 730px) !important;
-  max-width: 100% !important;
+  width: clamp(405px, 44.5vw, 700px) !important;
+  max-width: calc(100% - var(--card-idx, 0) * 0.45vw) !important;
 }
 
 @keyframes p3rPreviewCardIn {
@@ -2834,6 +2843,8 @@ body.about-screen-active .character-viewport {
   height: 100%;
   object-fit: cover;
   display: block;
+  outline: 1px solid oklch(1 0 0 / 0.1);
+  outline-offset: -1px;
 }
 
 .slink-preview-badge {
@@ -2911,20 +2922,55 @@ body.about-screen-active .character-viewport {
   font-weight: 900;
   font-size: 0.88rem;
   letter-spacing: 0.06em;
-  padding: 8px 18px;
+  padding: 8px 16px 8px 18px;
   transform: skewX(-10deg);
   cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
   transition: transform 0.16s ease, filter 0.16s ease;
 }
 
-.slink-preview-open-btn:hover {
-  transform: skewX(-10deg) translateY(-2px);
-  filter: brightness(1.12);
+@media (hover: hover) {
+  .slink-preview-open-btn:hover {
+    transform: skewX(-10deg) translateY(-2px);
+    filter: brightness(1.12);
+  }
 }
 
 @media (max-width: 1220px) {
   .slink-preview-panel {
     width: clamp(290px, 34vw, 390px);
+  }
+}
+
+@media (max-height: 720px) {
+  #project-page .slink-viewport {
+    padding: 3.5vh 4.5vw 2.5vh 0;
+  }
+
+  #project-page .slink-cards-container {
+    --card-height: 50px;
+    --card-gap: 7px;
+    max-height: calc(100vh - 172px);
+    max-height: calc(100dvh - 172px);
+  }
+
+  #project-page .slink-card {
+    width: clamp(380px, 41.5vw, 560px);
+  }
+
+  #project-page .slink-card.active {
+    width: clamp(405px, 44.5vw, 600px) !important;
+  }
+}
+
+@media (max-height: 620px) {
+  #project-page .slink-preview-panel {
+    box-sizing: border-box;
+    max-height: calc(100vh - 6vh);
+    max-height: calc(100dvh - 6vh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 1vh 10px 2vh 12px;
   }
 }
 
@@ -5094,11 +5140,14 @@ screen and (max-aspect-ratio: 1/1) and (max-width: 1024px) {
     max-height: calc(100dvh - clamp(60px, 11vh, 76px)) !important;
     overflow-y: auto !important;
     overflow-x: hidden !important;
+    overscroll-behavior: contain !important;
     -webkit-overflow-scrolling: touch !important;
-    padding: 2px 6px 12px 2px !important;
+    padding: 2px 12px 12px 8px !important;
+    box-sizing: border-box !important;
     margin-left: 0 !important;
     --slink-skew: -20deg !important;
     width: 100% !important;
+    max-width: 100% !important;
     scrollbar-width: thin !important;
   }
 
@@ -5112,6 +5161,7 @@ screen and (max-aspect-ratio: 1/1) and (max-width: 1024px) {
     height: clamp(32px, 4.4vh, 38px) !important;
     width: 100% !important;
     max-width: 100% !important;
+    flex-shrink: 0 !important;
     margin-left: 0 !important;
     padding: 0 !important;
     box-sizing: border-box !important;
@@ -5166,6 +5216,7 @@ screen and (max-aspect-ratio: 1/1) and (max-width: 1024px) {
     max-height: calc(100dvh - clamp(14px, 2.8vh, 22px)) !important;
     overflow-y: auto !important;
     overflow-x: hidden !important;
+    overscroll-behavior: contain !important;
     -webkit-overflow-scrolling: touch !important;
   }
 
@@ -5259,7 +5310,7 @@ screen and (max-aspect-ratio: 1/1) and (max-width: 1024px) {
   }
 
   #project-page .slink-preview-open-btn {
-    padding: clamp(3px, 0.6vh, 5px) clamp(9px, 1.2vw, 14px) !important;
+    padding: clamp(3px, 0.6vh, 5px) clamp(8px, 1.1vw, 12px) clamp(3px, 0.6vh, 5px) clamp(10px, 1.3vw, 14px) !important;
     font-size: clamp(0.64rem, 0.85vw, 0.74rem) !important;
   }
 

@@ -43,6 +43,10 @@ const options = [
       {
         title: "Quantitative Data Analyst Portfolio",
         desc: "End-to-end data analysis portfolio with 4 reproducible Python & SQLite case studies and interactive Chart.js visuals."
+      },
+      {
+        title: "Barcell, Barthon & Barquery",
+        desc: "Interactive local-first Excel (HyperFormula), Python (Pyodide), and PostgreSQL (PGlite) bootcamps built with Next.js."
       }
     ]
   },
@@ -207,6 +211,45 @@ const slinkData = [
     image: "assets/projects/6.jpg",
     url: "https://fatkhulb.github.io/portda/",
     linkLabel: "Open Portfolio"
+  },
+  {
+    numeral: "VII",
+    title: "BARCELL",
+    fullTitle: "BARCELL — INTERACTIVE EXCEL BOOTCAMP",
+    subtitle: "Data Analytics · 2026 · Excel, HyperFormula, Next.js",
+    type: "Data Analytics",
+    year: "2026",
+    tools: ["Excel", "HyperFormula", "ExcelJS", "Next.js", "TypeScript", "Tailwind CSS"],
+    desc: "An interactive local-first Excel bootcamp running HyperFormula & Excel 365 dynamic arrays (XLOOKUP, FILTER, LET, LAMBDA) in-browser, featuring 87 curated cases, Formula X-Ray, Pivot/Power Query/VBA labs, and .xlsx export.",
+    image: "assets/projects/7.jpg",
+    url: "https://barcell.vercel.app/",
+    linkLabel: "Open Project"
+  },
+  {
+    numeral: "VIII",
+    title: "BARTHON",
+    fullTitle: "BARTHON — INTERACTIVE PYTHON BOOTCAMP",
+    subtitle: "Data Analytics · 2026 · Python, Pyodide, Next.js",
+    type: "Data Analytics",
+    year: "2026",
+    tools: ["Python", "Pyodide", "pandas", "NumPy", "Next.js", "TypeScript"],
+    desc: "A local-first interactive Python bootcamp powered by CPython 3.13 WASM via Pyodide with pandas & NumPy, featuring 152 mission branches, sys.settrace Execution X-Ray, 19 Analytics/ETL labs, and .py/.ipynb capstones.",
+    image: "assets/projects/8.jpg",
+    url: "https://barthon.vercel.app/",
+    linkLabel: "Open Project"
+  },
+  {
+    numeral: "IX",
+    title: "BARQUERY",
+    fullTitle: "BARQUERY — INTERACTIVE SQL BOOTCAMP",
+    subtitle: "Data Analytics · 2026 · PostgreSQL, PGlite, Next.js",
+    type: "Data Analytics",
+    year: "2026",
+    tools: ["PostgreSQL", "PGlite", "libpg-query", "Next.js", "TypeScript", "Tailwind CSS"],
+    desc: "An interactive local-first PostgreSQL 17 SQL bootcamp running PGlite WASM & libpg-query AST in-browser, featuring 152 curated SQL scenarios, Query X-Ray, 19 Analytics/ETL/Engine labs, and .sql capstones.",
+    image: "assets/projects/9.jpg",
+    url: "https://barquery.vercel.app/",
+    linkLabel: "Open Project"
   }
 ];
 
@@ -1235,6 +1278,14 @@ function selectSlinkCard(index, silent = false) {
       c.setAttribute("aria-selected", "false");
     }
   });
+  const activeCard = cards[selectedSlinkIndex];
+  if (activeCard && typeof activeCard.scrollIntoView === "function") {
+    activeCard.scrollIntoView({
+      block: "nearest",
+      inline: "nearest",
+      behavior: silent ? "auto" : "smooth"
+    });
+  }
   updateProjectPreview(slinkData[selectedSlinkIndex]);
   if (!silent) playSFX();
 }
