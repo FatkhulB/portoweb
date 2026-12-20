@@ -1,13 +1,26 @@
 # Persona 3 Reload Portfolio — Fatkhul Barri
 
+Live site: **[https://barri.my.id/](https://barri.my.id/)**
+
 Interactive web portfolio inspired by the signature UI/UX aesthetic of **Persona 3 Reload** (Atlus). Built with pure vanilla modern web technologies for maximum performance, 60fps animations, and mobile/desktop responsiveness.
 
 ## ✨ Features
 - **Persona 3 Reload Aesthetic**: High-contrast dark midnight blue, black, pure white, and vibrant cyan styling with custom cutout typography and geometric blade headers.
 - **Interactive Floating Music Deck**: Integrated BGM player featuring original Persona 3 tracks, scrubber timeline, play/pause, ±10s seek controls, and track selection.
-- **Project & Certificate Showcase**: Social Link-styled project inspection and verified credentials grid with live credential verification links.
+- **Project & Certificate Showcase**: Social Link-styled project inspection (9 projects) and verified credentials grid with live credential verification links.
 - **Mobile Responsive & Landscape Lock**: Tailored layouts for desktop, tablet, and mobile with corner quick-back buttons and auto-rotate guides.
 - **Seamless Browser Navigation**: Full HTML5 History API integration with hash routing, preventing unexpected page exits or `about:blank`.
+
+## 🚀 Featured Projects (9-Project Lineup)
+1. **I. Creative Design Project** ([View](https://canva.link/cng1zsi4jsuyj54)) — Visual identities, banners, key visuals, and promotional assets (`Canva`, `Figma`).
+2. **II. Snake Game** ([Play](https://snakegames-alpha.vercel.app/)) — Classic browser arcade game with customizable skins, maps, fruits, and local high scores (`HTML`, `CSS`, `JavaScript`).
+3. **III. StoneBound** ([Play](https://fatkhulb.github.io/StoneBound/)) — Retro 2D side-scrolling browser platformer (`TypeScript`, `Phaser 3`, `Vite`, `Firebase`).
+4. **IV. SkyBean Adventure** ([Play](https://fatkhulb.github.io/SkyBean/)) — 3D tropical ocean platformer across 6 themed islands and 12 heroes (`Three.js`, `JavaScript`, `Web Audio API`).
+5. **V. PRD Studio** ([Open](https://fatkhulb.github.io/PRD-Studio/)) — AI-powered PRD/GDD architecture studio with SVG & Mermaid wireframes and SQL schemas (`React`, `Tailwind CSS`, `PostgreSQL`).
+6. **VI. Quantitative Data Analyst Portfolio (`portda`)** ([Open](https://fatkhulb.github.io/portda/)) — 4 reproducible case studies covering survival LTV, Bayesian & CUPED A/B testing, credit risk, and IDX portfolio optimization (`Python`, `SQLite`, `SciPy`, `NumPy`, `Chart.js`).
+7. **VII. Barcell** ([Open](https://barcell.vercel.app/)) — Bilingual (`ID`/`EN`) interactive Excel bootcamp with regional `;`/`,` separator, live Cell ↔ `fx` sync, Ghost Font Tutorial & Challenge Mode, Formula X-Ray, 87 curated cases (`29×3` + dynamic practice), 67 Playbook functions, Pivot / Power Query / Office Scripts & Guided VBA labs, Mock Exam, `.xlsx` export, and optional Supabase cloud sync + Leaderboard (`Excel`, `HyperFormula`, `ExcelJS`, `Next.js`, `TypeScript`, `Tailwind CSS`, `Supabase`).
+8. **VIII. Barthon** ([Open](https://barthon.vercel.app/)) — Interactive local-first Python bootcamp running CPython 3.13 WASM with 152 mission branches, `sys.settrace` Execution X-Ray, 19 Analytics/ETL labs, and `.py`/`.ipynb` capstones (`Python`, `Pyodide`, `pandas`, `NumPy`, `Next.js`, `TypeScript`).
+9. **IX. Barquery** ([Open](https://barquery.vercel.app/)) — Interactive local-first PostgreSQL 17 SQL bootcamp with 152 SQL scenarios, Query X-Ray, 19 Analytics/ETL/Engine labs, and `.sql` capstones (`PostgreSQL`, `PGlite`, `libpg-query`, `Next.js`, `TypeScript`, `Tailwind CSS`).
 
 ## 🛠️ Tech Stack
 - HTML5 & Semantic Elements
@@ -18,6 +31,7 @@ Interactive web portfolio inspired by the signature UI/UX aesthetic of **Persona
 ## 👤 Author
 - **Fatkhul Barri**
 - Mathematics Student at Institut Teknologi Sepuluh Nopember (ITS)
+- Website: [barri.my.id](https://barri.my.id/)
 - GitHub: [FatkhulB](https://github.com/FatkhulB)
 - LinkedIn: [fatkhulbarrii](https://linkedin.com/in/fatkhulbarrii)
 

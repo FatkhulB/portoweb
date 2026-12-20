@@ -46,7 +46,7 @@ const options = [
       },
       {
         title: "Barcell, Barthon & Barquery",
-        desc: "Interactive local-first Excel (HyperFormula), Python (Pyodide), and PostgreSQL (PGlite) bootcamps built with Next.js."
+        desc: "Interactive HyperFormula Excel (bilingual ID/EN), Pyodide Python, and PGlite PostgreSQL bootcamps with live X-Ray & cloud sync."
       }
     ]
   },
@@ -219,8 +219,8 @@ const slinkData = [
     subtitle: "Data Analytics · 2026 · Excel, HyperFormula, Next.js",
     type: "Data Analytics",
     year: "2026",
-    tools: ["Excel", "HyperFormula", "ExcelJS", "Next.js", "TypeScript", "Tailwind CSS"],
-    desc: "An interactive local-first Excel bootcamp running HyperFormula & Excel 365 dynamic arrays (XLOOKUP, FILTER, LET, LAMBDA) in-browser, featuring 87 curated cases, Formula X-Ray, Pivot/Power Query/VBA labs, and .xlsx export.",
+    tools: ["Excel", "HyperFormula", "ExcelJS", "Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
+    desc: "Bilingual (ID/EN) UI & curriculum Excel bootcamp with ;/, delimiter, live Cell ↔ fx sync, Tutorial Ghost Font & Challenge Mode, Formula X-Ray, 87 cases (29×3 + dynamic), 67 Playbook functions, Pivot/Power Query/Office Scripts & Guided VBA labs, Mock Exam, .xlsx export & Supabase sync/Leaderboard.",
     image: "assets/projects/7.jpg",
     url: "https://barcell.vercel.app/",
     linkLabel: "Open Project"
