@@ -246,8 +246,8 @@ const slinkData = [
     type: "Data Analytics",
     year: "2026",
     tools: ["PostgreSQL", "PGlite", "libpg-query", "Next.js", "TypeScript", "Tailwind CSS"],
-    desc: "An interactive local-first PostgreSQL 17 SQL bootcamp running PGlite WASM & libpg-query AST in-browser, featuring 152 curated SQL scenarios, Query X-Ray, 19 Analytics/ETL/Engine labs, and .sql capstones.",
-    image: "assets/projects/9.jpg",
+    desc: "An interactive local-first PostgreSQL 17 SQL bootcamp running PGlite WASM & libpg-query AST in-browser, featuring a continuous Duolingo-style roadmap (6 chapters, 38 missions, 152+ scenarios), simple 4-tab navigation, focused SQL studio, draggable Bari tutorial guide, Query X-Ray, 19 Analytics/ETL/Engine labs, and .sql capstones.",
+    image: "assets/projects/9.jpg?v=104",
     url: "https://barquery.vercel.app/",
     linkLabel: "Open Project"
   }
