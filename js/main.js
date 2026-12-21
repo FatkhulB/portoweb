@@ -233,8 +233,8 @@ const slinkData = [
     type: "Data Analytics",
     year: "2026",
     tools: ["Python", "Pyodide", "pandas", "NumPy", "Next.js", "TypeScript"],
-    desc: "A local-first interactive Python bootcamp powered by CPython 3.13 WASM via Pyodide with pandas & NumPy, featuring 152 mission branches, sys.settrace Execution X-Ray, 19 Analytics/ETL labs, and .py/.ipynb capstones.",
-    image: "assets/projects/8.jpg",
+    desc: "A local-first interactive Python bootcamp powered by CPython 3.13 WASM via Pyodide with pandas & NumPy, featuring a continuous Duolingo-style roadmap (6 chapters, 38 missions, 152 branches), simple 4-tab navigation, focused Python studio, draggable Bari tutorial guide, sys.settrace Execution X-Ray, 19 Analytics/ETL/Engine labs, and .py/.ipynb capstones.",
+    image: "assets/projects/8.jpg?v=105",
     url: "https://barthon.vercel.app/",
     linkLabel: "Open Project"
   },
