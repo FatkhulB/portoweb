@@ -220,8 +220,8 @@ const slinkData = [
     type: "Data Analytics",
     year: "2026",
     tools: ["Excel", "HyperFormula", "ExcelJS", "Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
-    desc: "Bilingual (ID/EN) UI & curriculum Excel bootcamp with Chapter → Stage → Level learning path (6 chapters, 29 stages, 87+ cases), ;/, delimiter, live Cell ↔ fx sync, Tutorial Ghost Font & Challenge Mode, Formula X-Ray, 67 Playbook functions, Pivot/Power Query/Office Scripts & Guided VBA labs, Mock Exam, .xlsx export & Supabase sync/Leaderboard.",
-    image: "assets/projects/7.jpg",
+    desc: "Bilingual (ID/EN) UI & curriculum Excel bootcamp with a continuous Duolingo-style roadmap (6 chapters, 29 stages, 87+ cases), simple 4-tab navigation, focused lesson studio, draggable Bari tutorial guide, ;/, delimiter, live Cell ↔ fx sync, Formula X-Ray, 67 Playbook functions, Pivot/Power Query/Office Scripts & Guided VBA labs, Mock Exam, .xlsx export & Supabase sync/Leaderboard.",
+    image: "assets/projects/7.jpg?v=103",
     url: "https://barcell.vercel.app/",
     linkLabel: "Open Project"
   },
