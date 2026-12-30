@@ -46,7 +46,7 @@ const options = [
       },
       {
         title: "Barcell, Barthon & Barquery",
-        desc: "Interactive HyperFormula Excel (bilingual ID/EN), Pyodide Python, and PGlite PostgreSQL bootcamps with live X-Ray & cloud sync."
+        desc: "Interactive HyperFormula Excel (bilingual ID/EN), Pyodide Python, and PGlite PostgreSQL bootcamps with Extreme Boss levels, live X-Ray & cloud sync."
       }
     ]
   },
@@ -220,8 +220,8 @@ const slinkData = [
     type: "Data Analytics",
     year: "2026",
     tools: ["Excel", "HyperFormula", "ExcelJS", "Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
-    desc: "Bilingual (ID/EN) UI & curriculum Excel bootcamp with a continuous Duolingo-style roadmap (6 chapters, 29 stages, 87+ cases), simple 4-tab navigation, focused lesson studio, draggable Bari tutorial guide, ;/, delimiter, live Cell ↔ fx sync, Formula X-Ray, 67 Playbook functions, Pivot/Power Query/Office Scripts & Guided VBA labs, Mock Exam, .xlsx export & Supabase sync/Leaderboard.",
-    image: "assets/projects/7.jpg?v=103",
+    desc: "Bilingual (ID/EN) UI & curriculum Excel bootcamp with a continuous Duolingo-style roadmap (6 chapters, 47 stages, 188+ curated & dynamic cases incl. Level 4 Extreme / Boss), simple 4-tab navigation, focused lesson studio, draggable Bari tutorial guide, ;/, delimiter, live Cell ↔ fx sync, Formula X-Ray, Excel 365 LAMBDA/SCAN/REDUCE/BYROW engine, 100 Playbook functions, 5 Dojo arenas, 6 Pivot & 6 Power Query labs, 8 Clinic cases, 3 Capstones, Mock Exam, .xlsx export & Supabase sync/Leaderboard.",
+    image: "assets/projects/7.jpg?v=106",
     url: "https://barcell.vercel.app/",
     linkLabel: "Open Project"
   },
@@ -233,8 +233,8 @@ const slinkData = [
     type: "Data Analytics",
     year: "2026",
     tools: ["Python", "Pyodide", "pandas", "NumPy", "Next.js", "TypeScript"],
-    desc: "A local-first interactive Python bootcamp powered by CPython 3.13 WASM via Pyodide with pandas & NumPy, featuring a continuous Duolingo-style roadmap (6 chapters, 38 missions, 152 branches), simple 4-tab navigation, focused Python studio, draggable Bari tutorial guide, sys.settrace Execution X-Ray, 19 Analytics/ETL/Engine labs, and .py/.ipynb capstones.",
-    image: "assets/projects/8.jpg?v=105",
+    desc: "A local-first interactive Python bootcamp powered by CPython 3.13 WASM via Pyodide with pandas & NumPy, featuring a continuous Duolingo-style roadmap (6 chapters, 44 missions, 201+ curated branches incl. Level 5 Extreme), simple 4-tab navigation, focused Python studio, draggable Bari tutorial guide, sys.settrace Execution X-Ray, 112 runnable Playbook topics, 24 Analytics/ETL/Engine labs, 20 Clinic cases, and 6 .py/.ipynb capstones.",
+    image: "assets/projects/8.jpg?v=106",
     url: "https://barthon.vercel.app/",
     linkLabel: "Open Project"
   },
@@ -246,8 +246,8 @@ const slinkData = [
     type: "Data Analytics",
     year: "2026",
     tools: ["PostgreSQL", "PGlite", "libpg-query", "Next.js", "TypeScript", "Tailwind CSS"],
-    desc: "An interactive local-first PostgreSQL 17 SQL bootcamp running PGlite WASM & libpg-query AST in-browser, featuring a continuous Duolingo-style roadmap (6 chapters, 38 missions, 152+ scenarios), simple 4-tab navigation, focused SQL studio, draggable Bari tutorial guide, Query X-Ray, 19 Analytics/ETL/Engine labs, and .sql capstones.",
-    image: "assets/projects/9.jpg?v=104",
+    desc: "An interactive local-first PostgreSQL 17 SQL bootcamp running PGlite WASM & libpg-query AST in-browser, featuring a continuous Duolingo-style roadmap (6 chapters, 44 missions, 201+ curated scenarios incl. Level 5 Extreme), simple 4-tab navigation, focused SQL studio, draggable Bari tutorial guide, Query X-Ray, 109 PostgreSQL 17 Playbook topics, 24 Analytics/ETL/Engine labs, 20 Clinic cases, and 6 .sql capstones.",
+    image: "assets/projects/9.jpg?v=106",
     url: "https://barquery.vercel.app/",
     linkLabel: "Open Project"
   }
